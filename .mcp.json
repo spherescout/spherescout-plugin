@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spherescout": {
+      "type": "http",
+      "url": "https://mcp.spherescout.io/mcp"
+    }
+  }
+}
