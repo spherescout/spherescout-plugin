@@ -1,0 +1,10 @@
+{
+  "name": "spherescout",
+  "version": "1.0.0",
+  "description": "Find local businesses by category and place, worldwide, count them, and export them with their public contact details to your SphereScout account.",
+  "mcpServers": {
+    "spherescout": {
+      "httpUrl": "https://mcp.spherescout.io/mcp"
+    }
+  }
+}

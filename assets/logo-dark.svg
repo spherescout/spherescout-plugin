@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img">
+  <title>SphereScout</title>
+  <defs>
+    <clipPath id="mosaic-dark-clip">
+      <circle cx="256" cy="256" r="228"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mosaic-dark-clip)">
+    <rect x="124" y="28" width="72" height="72" fill="#60A5FA"/>
+    <rect x="220" y="28" width="72" height="72" fill="#2563EB"/>
+    <rect x="316" y="28" width="72" height="72" fill="#60A5FA"/>
+    <rect x="28" y="124" width="72" height="72" fill="#60A5FA"/>
+    <rect x="124" y="124" width="72" height="72" fill="#2563EB"/>
+    <rect x="220" y="124" width="72" height="72" fill="#60A5FA"/>
+    <rect x="316" y="124" width="72" height="72" fill="#2563EB"/>
+    <rect x="412" y="124" width="72" height="72" fill="#60A5FA"/>
+    <rect x="28" y="220" width="72" height="72" fill="#2563EB"/>
+    <rect x="124" y="220" width="72" height="72" fill="#60A5FA"/>
+    <rect x="220" y="220" width="72" height="72" fill="#2563EB"/>
+    <rect x="316" y="220" width="72" height="72" fill="#C4F000"/>
+    <rect x="412" y="220" width="72" height="72" fill="#2563EB"/>
+    <rect x="28" y="316" width="72" height="72" fill="#60A5FA"/>
+    <rect x="124" y="316" width="72" height="72" fill="#2563EB"/>
+    <rect x="220" y="316" width="72" height="72" fill="#60A5FA"/>
+    <rect x="316" y="316" width="72" height="72" fill="#2563EB"/>
+    <rect x="412" y="316" width="72" height="72" fill="#60A5FA"/>
+    <rect x="124" y="412" width="72" height="72" fill="#60A5FA"/>
+    <rect x="220" y="412" width="72" height="72" fill="#2563EB"/>
+    <rect x="316" y="412" width="72" height="72" fill="#60A5FA"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spherescout",
+  "version": "1.0.0",
+  "description": "Find local businesses by category and place, worldwide, count them, and export them with their public contact details to your SphereScout account.",
+  "author": {
+    "name": "SphereScout",
+    "email": "contact@spherescout.io",
+    "url": "https://www.spherescout.io"
+  },
+  "homepage": "https://www.spherescout.io/en/products/mcp/",
+  "repository": "https://github.com/spherescout/spherescout-plugin",
+  "license": "MIT",
+  "keywords": [
+    "local businesses",
+    "lead generation",
+    "prospecting",
+    "B2B leads",
+    "business contacts",
+    "sales",
+    "marketing",
+    "market research",
+    "business directory",
+    "agencies"
+  ]
+}
